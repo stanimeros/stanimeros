@@ -1,27 +1,33 @@
-## Pantelis Stanimeros
+# hi, i'm pantelis 👋
 
-AI researcher and full-stack developer. I work on how autonomous agents, vehicles and people coordinate in space without giving up their privacy, and I ship production web and mobile apps along the way.
+I build the software and I do the research. On the research side, I work on how autonomous agents, vehicles and people
+can agree on where to meet without revealing where they are or what they want; that's my MSc thesis (AIDA, University
+of Macedonia). On the software side, I ship web and Flutter apps for clients, and I write small tools whenever I do
+something by hand twice.
+
+### things that are true
+
+- 4 papers in two years (listed below).
+- Near, my first paper, started as an app: it finds the people nearest to you without anyone sharing their exact
+  location.
+- Most of my code is client work, so it's private. What's public here are my own tools and my research code.
+
+### things i made
+
+| | |
+|---|---|
+| [**app-store-suite**](https://github.com/stanimeros/app-store-suite) | Makes the App Store and Play Store assets for a Flutter app: framed screenshots, icons, feature graphics and AI-written listing copy. |
+| [**i18n-sync**](https://github.com/stanimeros/i18n-sync) | Keeps locale files in sync with an LLM. Edit any language and the others follow. |
+| [**buildthis**](https://github.com/stanimeros/buildthis) | People post the problems they want an app for and upvote the ones they share. Builders ship solutions and compete on the same problem. |
+| [**near-flutter**](https://github.com/stanimeros/near-flutter) | The Flutter app behind the Near paper: find the users nearest to you while everyone's location stays private. |
+| [**ant-colony-epymarl**](https://github.com/stanimeros/ant-colony-epymarl) | Ant colony optimization combined with multi-agent reinforcement learning, built on EPyMARL. |
+| [**bioasq-mesh-classifier**](https://github.com/stanimeros/bioasq-mesh-classifier) | Biomedical NLP: assigns MeSH labels to papers for the BioASQ challenge. |
+
+### papers
+
+- [Toward Decentralized Spatial Coordination Among Heterogeneous Agents with Undisclosed Preferences](https://doi.org/10.1145/3841645.3843410). ACM SIGSPATIAL 2026, vision paper.
+- [A Multi-Component System for Multi-Label ICD-10 Classification of Greek Cardiology Discharge Summaries](https://ceur-ws.org/Vol-4283/paper43.pdf). CLEF 2026, BioASQ ElCardioCC.
+- [Near for All: Clustering-Based Privacy-Preserving Meetings for Human–Autonomous Vehicle Ecosystems](https://doi.org/10.1007/s42979-025-04517-w). SN Computer Science, 2026.
+- [Near: A Mobile Social Network for Finding Nearest Users with Privacy Preservation](https://doi.org/10.1007/978-3-031-93598-5_11). MEDES 2025, Springer CCIS.
 
 [stanimeros.com](https://stanimeros.com) · [LinkedIn](https://linkedin.com/in/stanimeros) · [hello@stanimeros.com](mailto:hello@stanimeros.com)
-
-### Publications
-
-- **Toward Decentralized Spatial Coordination Among Heterogeneous Agents with Undisclosed Preferences**<br>
-  ACM SIGSPATIAL 2026, Vision Paper · [doi](https://doi.org/10.1145/3841645.3843410)
-- **A Multi-Component System for Multi-Label ICD-10 Classification of Greek Cardiology Discharge Summaries**<br>
-  CLEF 2026, BioASQ ElCardioCC Shared Task · [pdf](https://ceur-ws.org/Vol-4283/paper43.pdf)
-- **Near for All: Clustering-Based Privacy-Preserving Meetings for Human–Autonomous Vehicle Ecosystems**<br>
-  SN Computer Science, 2026 · [doi](https://doi.org/10.1007/s42979-025-04517-w)
-- **Near: A Mobile Social Network for Finding Nearest Users with Privacy Preservation**<br>
-  MEDES 2025, CCIS, Springer · [doi](https://doi.org/10.1007/978-3-031-93598-5_11)
-
-### Selected work
-
-- [ant-colony-epymarl](https://github.com/stanimeros/ant-colony-epymarl): ant colony optimization with multi-agent reinforcement learning
-- [bioasq-mesh-classifier](https://github.com/stanimeros/bioasq-mesh-classifier): biomedical NLP, MeSH label classification for BioASQ
-- [cvrp-solver-using-variable-neighborhood-search-vns](https://github.com/stanimeros/cvrp-solver-using-variable-neighborhood-search-vns): capacitated vehicle routing with Variable Neighborhood Search
-- [fashion-mnist-clustering-and-visualization](https://github.com/stanimeros/fashion-mnist-clustering-and-visualization): clustering and embedding visualization on Fashion-MNIST
-
-### Stack
-
-Python, PyTorch, TensorFlow, TypeScript, React, Node.js, Flutter
