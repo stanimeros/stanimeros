@@ -20,7 +20,7 @@ something by hand twice.
 | [**i18n-sync**](https://github.com/stanimeros/i18n-sync) | Keeps locale files in sync with an LLM. Edit any language and the others follow. |
 | [**buildthis**](https://github.com/stanimeros/buildthis) | People post the problems they want an app for and upvote the ones they share. Builders ship solutions and compete on the same problem. |
 | [**near-flutter**](https://github.com/stanimeros/near-flutter) | The Flutter app behind the Near paper: find the users nearest to you while everyone's location stays private. |
-| [**ant-colony-epymarl**](https://github.com/stanimeros/ant-colony-epymarl) | Ant colony optimization combined with multi-agent reinforcement learning, built on EPyMARL. |
+| [**ant-colony-epymarl**](https://github.com/stanimeros/ant-colony-epymarl) | A swarm of ants learns to forage, lay pheromone trails and bring food home with multi-agent RL (MAPPO). 87.5% success on a 32×32 map with 32 ants. |
 | [**bioasq-mesh-classifier**](https://github.com/stanimeros/bioasq-mesh-classifier) | Biomedical NLP: assigns MeSH labels to papers for the BioASQ challenge. |
 
 ### papers
