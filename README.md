@@ -16,12 +16,11 @@ something by hand twice.
 
 | | |
 |---|---|
+| [**countersign**](https://github.com/stanimeros/countersign) | Your AI agent asks before it acts, and you approve on your phone with Face ID. Requests are end-to-end encrypted and approvals are signed in the Secure Enclave, so a hacked server can't fake a yes. |
+| [**reelwright**](https://github.com/stanimeros/reelwright) | Point an AI agent at raw footage and get a finished Instagram / TikTok reel: best takes, cuts that never clip a word, word-timed subtitles, checked against each platform's UI. |
+| [**stampfly-neural-pilot**](https://github.com/stanimeros/stampfly-neural-pilot) | A neural network meant to replace the whole PID chain of a 37 g ESP32 quadcopter, trained with RL (PPO) in a simulator calibrated on the drone's own black box. It rides along in shadow mode for now. |
 | [**app-store-suite**](https://github.com/stanimeros/app-store-suite) | Makes the App Store and Play Store assets for a Flutter app: framed screenshots, icons, feature graphics and AI-written listing copy. |
-| [**i18n-sync**](https://github.com/stanimeros/i18n-sync) | Keeps locale files in sync with an LLM. Edit any language and the others follow. |
-| [**buildthis**](https://github.com/stanimeros/buildthis) | People post the problems they want an app for and upvote the ones they share. Builders ship solutions and compete on the same problem. |
 | [**near-flutter**](https://github.com/stanimeros/near-flutter) | The Flutter app behind the Near paper: find the users nearest to you while everyone's location stays private. |
-| [**ant-colony-epymarl**](https://github.com/stanimeros/ant-colony-epymarl) | A swarm of ants learns to forage, lay pheromone trails and bring food home with multi-agent RL (MAPPO). 87.5% success on a 32×32 map with 32 ants. |
-| [**bioasq-mesh-classifier**](https://github.com/stanimeros/bioasq-mesh-classifier) | Biomedical NLP: assigns MeSH labels to papers for the BioASQ challenge. |
 
 ### papers
 
