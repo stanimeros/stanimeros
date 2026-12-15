@@ -8,13 +8,13 @@ something by hand twice.
 ### things that are true
 
 - 4 papers in two years (listed below).
-- Near, my first paper, started as an app: it finds the people nearest to you without anyone sharing their exact
-  location.
+- I ship my own apps to the stores too: [Fire Message](https://stanimeros.com/projects/fire-message), for sending
+  test push notifications from your phone, is live on the App Store and Google Play.
 - Most of my code is client work, so it's private. What's public here are my own tools and my research code.
 
 ### things i made
 
-| | |
+| project | what it does |
 |---|---|
 | [**countersign**](https://github.com/stanimeros/countersign) | Your AI agent asks before it acts, and you approve on your phone with Face ID. Requests are end-to-end encrypted and approvals are signed in the Secure Enclave, so a hacked server can't fake a yes. |
 | [**reelwright**](https://github.com/stanimeros/reelwright) | Point an AI agent at raw footage and get a finished Instagram / TikTok reel: best takes, cuts that never clip a word, word-timed subtitles, checked against each platform's UI. |
