@@ -8,8 +8,8 @@ something by hand twice.
 ### things that are true
 
 - 4 papers in two years (listed below).
-- I ship my own apps to the stores too: [Fire Message](https://stanimeros.com/projects/fire-message), for sending
-  test push notifications from your phone, is live on the App Store and Google Play.
+- 23 web and mobile products shipped since 2025 for clients in Greece, Germany and the UK, 8 of them on the App Store
+  and Google Play.
 - Most of my code is client work, so it's private. What's public here are my own tools and my research code.
 
 ### things i made
